@@ -1,4 +1,4 @@
-// ==UserScript==
+i// ==UserScript==
 // @name         4chan Catalog Right-Click to Hide
 // @include      http://boards.4chan.org/*
 // @include      https://boards.4chan.org/*
@@ -64,6 +64,8 @@
 // @exclude      https://www.4channel.org/donate
 // @exclude      http://www.4channel.org/donate?*
 // @exclude      https://www.4channel.org/donate?*
+// @exclude      *://boards.4chan.org/*/thread/*
+// @exclude      *://boards.4channel.org/*/thread/*
 // @grant        none
 // ==/UserScript==
 
