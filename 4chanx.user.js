@@ -106,8 +106,8 @@
 // @grant        GM.openInTab
 // @grant        GM.xmlHttpRequest
 // @run-at       document-start
-// @updateURL    https://raw.githubusercontent.com/BackfishAlexander/4ChanX/main/4chanx.user.js
-// @downloadURL  https://raw.githubusercontent.com/BackfishAlexander/4ChanX/main/4chanx.user.js
+// @updateURL    https://raw.githubusercontent.com/LiterallyJustAlex/4ChanX/main/4chanx.user.js
+// @downloadURL  https://raw.githubusercontent.com/LiterallyJustAlex/4ChanX/main/4chanx.user.js
 // @icon         data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAACVBMVEUAAGcAAABmzDNZt9VtAAAAAXRSTlMAQObYZgAAAF5JREFUeNrtkTESABAQxPD/R6tsE2dUGYUtFJvLDKf93KevHJAjpBorAQWSBIKqFASC4G0pCAkm4GfaEvgYXl0T6HBaE97f0vmnfYHbZOMLZCx9ISdKWwjOWZSC8GYm4SUGwfYgqI4AAAAASUVORK5CYII=
 // ==/UserScript==
 

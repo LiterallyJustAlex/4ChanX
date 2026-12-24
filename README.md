@@ -7,7 +7,7 @@ Upstream 4chan X 1.14.23.2 plus:
 
 ## Install on a new device
 
-Open <https://raw.githubusercontent.com/BackfishAlexander/4ChanX/main/4chanx.user.js> with Tampermonkey installed, then
+Open <https://raw.githubusercontent.com/LiterallyJustAlex/4ChanX/main/4chanx.user.js> with Tampermonkey installed, then
 import `desktop-settings.json` in 4chan X Settings → Export/Import.
 
 ## Shipping a change
