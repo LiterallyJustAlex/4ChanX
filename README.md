@@ -1,6 +1,6 @@
 # 4chan X (personal build)
 
-Upstream 4chan X 1.14.23.2 plus:
+Upstream 4chan X 1.14.24.2 plus:
 
 - **Right-click** a catalog thread to hide it (Shift+right-click for the normal menu).
 - **Ctrl+Z** (Cmd+Z on Mac) unhides the most recently hidden threads, one per press, until you reload the page.
